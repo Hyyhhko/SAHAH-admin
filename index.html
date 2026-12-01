@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0a0713">
+<title>ساحة · لوحة التحكم</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Reem+Kufi:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<div id="login" class="login hidden"></div>
+
+<div id="shell" class="hidden">
+  <aside class="side" id="side">
+    <div class="brand">ساحة <small>ADMIN</small></div>
+    <nav id="nav"></nav>
+    <div id="me"></div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="main">
+    <header class="top">
+      <button class="icon-btn menu" id="menu-btn" aria-label="القائمة">☰</button>
+      <h2 id="page-title"></h2>
+      <span class="pill">🧪 وضع المعاينة</span>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+
+<div id="modal" class="modal"><div id="modal-box" class="modal-box"></div></div>
+<div id="toasts"></div>
+
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
